@@ -8,7 +8,7 @@
    ===================================================================== */
 (function () {
   'use strict';
-  var V = '5';
+  var V = '5'; // V5 = 22 nových her
   var body = document.body;
   if (!body || !/\btype-detail\b/.test(body.className)) return;
 
