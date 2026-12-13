@@ -363,8 +363,30 @@
     { id: 'helldivers2', name: 'Helldivers 2', short: 'HD2', year: 2024, genre: 'Střílečka', hue: 52, a: 75, cap: 120, qs: 0.8, v: 8, up: 'f', fg: 0, rt: 0, core: 0.6, ram: 0.6, nvx: 1.0, amx: 1.0 },
     { id: 'fh5', name: 'Forza Horizon 5', short: 'FH5', year: 2021, genre: 'Závody', hue: 45, a: 105, cap: 200, qs: 0.75, v: 8, up: 'df', fg: 0, rt: 0, core: 0.4, ram: 0.5, nvx: 1.0, amx: 1.05 },
     { id: 'wow', name: 'World of Warcraft', short: 'WoW', year: 2004, genre: 'MMO', hue: 218, a: 260, cap: 205, qs: 0.6, v: 5, up: 'f', fg: 0, rt: 0, core: 0.4, ram: 0.5, nvx: 1.0, amx: 1.0 },
+    { id: 'wot', name: 'World of Tanks', short: 'WoT', year: 2010, genre: 'MMO', hue: 36, a: 225, cap: 270, qs: 0.55, v: 4, up: '', fg: 0, rt: 0, core: 0.55, ram: 0.5, nvx: 1.0, amx: 1.0 },
     { id: 'tarkov', name: 'Escape from Tarkov', short: 'EFT', year: 2017, genre: 'Střílečka', hue: 70, a: 100, cap: 95, qs: 0.8, v: 8, up: 'df', fg: 0, rt: 0, core: 0.8, ram: 0.9, nvx: 1.0, amx: 1.0 },
-    { id: 'poe2', name: 'Path of Exile 2', short: 'PoE2', year: 2024, genre: 'RPG', hue: 20, a: 65, cap: 120, qs: 0.9, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.6, nvx: 1.0, amx: 1.0 }
+    { id: 'poe2', name: 'Path of Exile 2', short: 'PoE2', year: 2024, genre: 'RPG', hue: 20, a: 65, cap: 120, qs: 0.9, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.6, nvx: 1.0, amx: 1.0 },
+    { id: 'minecraft', name: 'Minecraft (Java)', short: 'MC', year: 2011, genre: 'Sandbox', hue: 120, a: 420, cap: 330, qs: 0.25, v: 3, up: '', fg: 0, rt: 0, core: 0.35, ram: 0.45, nvx: 1.0, amx: 0.97 },
+    { id: 'warthunder', name: 'War Thunder', short: 'WT', year: 2013, genre: 'Simulátor', hue: 24, a: 200, cap: 250, qs: 0.6, v: 5, up: '', fg: 0, rt: 0, core: 0.4, ram: 0.5, nvx: 1.0, amx: 1.0 },
+    { id: 'warframe', name: 'Warframe', short: 'WF', year: 2013, genre: 'Akční', hue: 195, a: 210, cap: 280, qs: 0.55, v: 4, up: '', fg: 0, rt: 0, core: 0.5, ram: 0.6, nvx: 1.0, amx: 1.0 },
+    { id: 'ets2', name: 'Euro Truck Simulator 2', short: 'ETS2', year: 2012, genre: 'Simulátor', hue: 32, a: 170, cap: 210, qs: 0.4, v: 3, up: '', fg: 0, rt: 0, core: 0.15, ram: 0.3, nvx: 1.0, amx: 1.0 },
+    { id: 'kcd2', name: 'Kingdom Come: Deliverance II', short: 'KCD2', year: 2025, genre: 'RPG', hue: 48, a: 66, cap: 105, qs: 0.95, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.7, nvx: 1.0, amx: 1.0 },
+    { id: 'palworld', name: 'Palworld', short: 'PAL', year: 2024, genre: 'Survival', hue: 175, a: 95, cap: 130, qs: 0.85, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.7, nvx: 1.0, amx: 1.0 },
+    { id: 'rust', name: 'Rust', short: 'Rust', year: 2018, genre: 'Survival', hue: 16, a: 80, cap: 115, qs: 0.8, v: 8, up: 'f', fg: 0, rt: 0, core: 0.8, ram: 0.8, nvx: 1.0, amx: 1.0 },
+    { id: 'cities2', name: 'Cities: Skylines II', short: 'CS2C', year: 2023, genre: 'Strategie', hue: 150, a: 36, cap: 70, qs: 0.9, v: 8, up: 'f', fg: 0, rt: 0, core: 0.9, ram: 0.9, nvx: 1.0, amx: 1.0 },
+    { id: 'genshin', name: 'Genshin Impact', short: 'GI', year: 2020, genre: 'Akční RPG', hue: 200, a: 130, cap: 120, qs: 0.5, v: 4, up: '', fg: 0, rt: 0, core: 0.4, ram: 0.4, nvx: 1.0, amx: 1.0 },
+    { id: 'diablo4', name: 'Diablo IV', short: 'D4', year: 2023, genre: 'RPG', hue: 2, a: 110, cap: 200, qs: 0.7, v: 8, up: 'df', fg: 0, rt: 0, core: 0.4, ram: 0.5, nvx: 1.0, amx: 1.0 },
+    { id: 'sims4', name: 'The Sims 4', short: 'S4', year: 2014, genre: 'Simulátor', hue: 140, a: 250, cap: 200, qs: 0.4, v: 3, up: '', fg: 0, rt: 0, core: 0.6, ram: 0.5, nvx: 1.0, amx: 1.0 },
+    { id: 'deltaforce', name: 'Delta Force', short: 'DF', year: 2025, genre: 'Střílečka', hue: 110, a: 110, cap: 200, qs: 0.75, v: 6, up: 'df', fg: 0, rt: 0, core: 0.5, ram: 0.6, nvx: 1.0, amx: 1.0 },
+    { id: 'fc26', name: 'EA SPORTS FC 26', short: 'FC26', year: 2025, genre: 'Sport', hue: 130, a: 180, cap: 250, qs: 0.5, v: 5, up: '', fg: 0, rt: 0, core: 0.4, ram: 0.5, nvx: 1.0, amx: 1.0 },
+    { id: 'bo6', name: 'Call of Duty: Black Ops 6', short: 'BO6', year: 2024, genre: 'Střílečka', hue: 20, a: 90, cap: 170, qs: 0.8, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.7, nvx: 1.0, amx: 1.0 },
+    { id: 'starfield', name: 'Starfield', short: 'SF', year: 2023, genre: 'RPG', hue: 215, a: 52, cap: 100, qs: 0.9, v: 8, up: 'df', fg: 0, rt: 0, core: 0.8, ram: 0.8, nvx: 1.0, amx: 1.03 },
+    { id: 'spacemarine2', name: 'Warhammer 40,000: Space Marine 2', short: 'SM2W', year: 2024, genre: 'Akční', hue: 45, a: 55, cap: 120, qs: 0.9, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.7, nvx: 1.0, amx: 1.0 },
+    { id: 'dyinglight2', name: 'Dying Light 2', short: 'DL2', year: 2022, genre: 'Akční RPG', hue: 30, a: 62, cap: 120, qs: 0.9, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.7, nvx: 1.0, amx: 1.0 },
+    { id: 'msfs2024', name: 'Microsoft Flight Simulator 2024', short: 'MSFS', year: 2024, genre: 'Simulátor', hue: 205, a: 38, cap: 70, qs: 0.9, v: 10, up: 'df', fg: 0, rt: 0, core: 0.9, ram: 0.9, nvx: 1.0, amx: 1.0 },
+    { id: 'dbd', name: 'Dead by Daylight', short: 'DbD', year: 2016, genre: 'Horor', hue: 355, a: 150, cap: 220, qs: 0.6, v: 5, up: '', fg: 0, rt: 0, core: 0.5, ram: 0.5, nvx: 1.0, amx: 1.0 },
+    { id: 'satisfactory', name: 'Satisfactory', short: 'SAT', year: 2024, genre: 'Simulátor', hue: 25, a: 70, cap: 110, qs: 0.8, v: 6, up: 'df', fg: 0, rt: 0, core: 0.7, ram: 0.7, nvx: 1.0, amx: 1.0 },
+    { id: 'readyornot', name: 'Ready or Not', short: 'RoN', year: 2023, genre: 'Střílečka', hue: 220, a: 60, cap: 110, qs: 1.0, v: 8, up: 'df', fg: 0, rt: 0, core: 0.6, ram: 0.7, nvx: 1.0, amx: 1.0 }
   ];
 
   /* Předvolené (zvýrazněné) hry v nabídce — pořadí výběru */

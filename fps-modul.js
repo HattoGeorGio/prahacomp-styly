@@ -214,8 +214,12 @@
     pubg: 578080, marvelrivals: 2767030, bf6: 2807960, arcraiders: 1808500, doomtda: 3017860, cyberpunk: 1091500,
     witcher3: 292030, bg3: 1086940, eldenring: 1245620, clairobscur: 1903340, hogwarts: 990080, stalker2: 1643320,
     rdr2: 1174180, gta5: 271590, spiderman2: 2651280, wukong: 2358720, mhwilds: 2246340, acshadows: 3159330,
-    helldivers2: 553850, fh5: 1551360, poe2: 2694490 };
-  var STEAM_FILE = { bf6: 'library_hero.jpg' }; // header.jpg je u BF6 prázdný
+    helldivers2: 553850, fh5: 1551360, poe2: 2694490, wot: 1407200, warthunder: 236390, warframe: 230410,
+    ets2: 227300, kcd2: 1771300, palworld: 1623730,
+    rust: 252490, cities2: 949230, diablo4: 2344520, sims4: 1222670, deltaforce: 2507950, fc26: 3405690, bo6: 2933620,
+    starfield: 1716740, spacemarine2: 2183900, dyinglight2: 534380, msfs2024: 2537590, dbd: 381210, satisfactory: 526870,
+    readyornot: 1144200 };
+  var STEAM_FILE = { bf6: 'library_hero.jpg', fc26: 'library_hero.jpg' }; // header.jpg je u BF6 prázdný
   function artUrl(g) {
     var id = STEAM[g.id];
     return id ? 'https://cdn.akamai.steamstatic.com/steam/apps/' + id + '/' + (STEAM_FILE[g.id] || 'header.jpg') : '';
@@ -225,7 +229,7 @@
      [soubor, 1 = černé logo → přebarvit na bílé] */
   var LOGO = { fortnite: ['Fortnite_logo_2.svg', 1], valorant: ['Valorant_logo_-_pink_color_version.svg', 0],
     lol: ['League_of_Legends_2019_vector.svg', 0], aw2: ['Alan_Wake_II_logo.svg', 0] };
-  var NAMEONLY = { wow: 1, tarkov: 1 }; // bez dostupného loga → pěkný nápis s celým názvem
+  var NAMEONLY = { wow: 1, tarkov: 1, minecraft: 1, genshin: 1 }; // bez dostupného loga → pěkný nápis s celým názvem
 
   function buildTiles() {
     el.games.innerHTML = games.map(function (g) {
