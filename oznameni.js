@@ -126,7 +126,7 @@
       '.pcxo-bar__txt{margin:0;font-size:13.5px;line-height:1.4;font-weight:400;color:rgba(255,255,255,.94);text-align:left}',
       '.pcxo-bar__txt strong{font-weight:600;color:#fff;letter-spacing:.1px}',
       '.pcxo-bar__btn{appearance:none;-webkit-appearance:none;cursor:pointer;flex:0 0 auto;font:600 12px/1 Poppins,"Segoe UI",Arial,sans-serif;letter-spacing:.3px;color:#fff;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.34);border-radius:999px;padding:7px 15px;transition:background .2s,border-color .2s,transform .2s}',
-      '.pcxo-bar__btn:hover,.pcxo-bar__btn:focus-visible{background:linear-gradient(90deg,#5B2CDB,#18A073);border-color:transparent;outline:none}',
+      '.pcxo-bar__btn:hover,.pcxo-bar__btn:focus-visible{background:linear-gradient(90deg,#5B2CDB,#18A073);background-origin:border-box;background-clip:border-box;border-color:transparent;outline:none}',
       '.pcxo-bar__btn:focus-visible{box-shadow:0 0 0 3px rgba(155,135,245,.55)}',
       /* okno */
       '.pcxo-ov{position:fixed;inset:0;z-index:100000;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(4,6,12,.74);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;visibility:hidden;transition:opacity .28s ease,visibility .28s}',
