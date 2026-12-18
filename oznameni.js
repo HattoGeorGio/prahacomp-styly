@@ -174,7 +174,7 @@
       '.pcxo-bar__btn .pcxo-long{display:none}',
       '.pcxo-card{padding:44px 22px 24px;border-radius:22px}',
       '.pcxo-ov{padding:22px 30px}',
-      '.pcxo-hat{top:-37px;left:-28px;width:66px;height:53px}',
+      '.pcxo-hat{top:-32px;left:-23px;width:66px;height:53px}',
       '.pcxo-chip{font-size:56px}',
       '.pcxo-title{font-size:22px!important}',
       '.pcxo-text{font-size:14px}',
